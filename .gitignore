@@ -1,0 +1,15 @@
+# Arquivos com senhas e configurações privadas
+.env
+
+# Ambiente virtual do Python
+.venv/
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Configurações locais do PyCharm
+.idea/
+
+# Arquivo da versão estilizada
+teste.py
