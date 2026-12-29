@@ -4,7 +4,6 @@
 import requests
 from datetime import date
 
-
 def main():
     PRECOS_MARMITAS = {
         "P": 15,
@@ -353,3 +352,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+#python -m uvicorn api.main:app --reload
